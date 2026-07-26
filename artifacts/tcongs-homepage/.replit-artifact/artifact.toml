@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/"
+title = "TCONGS Infotech Homepage"
+version = "1.0.0"
+id = "artifacts/tcongs-homepage"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 18234
+
+[services.development]
+run = "pnpm --filter @workspace/tcongs-homepage run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/tcongs-homepage", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/tcongs-homepage/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "18234"
+BASE_PATH = "/"
