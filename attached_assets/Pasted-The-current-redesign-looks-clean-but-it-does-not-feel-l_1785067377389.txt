@@ -1,0 +1,71 @@
+The current redesign looks clean but it does not feel like an upgraded version of TCONGS Infotech. It looks like a generic SaaS template.
+
+Please redesign and improve the existing homepage while preserving TCONGS Infotech's identity.
+
+Do NOT rebuild the project from scratch.
+
+Improve the existing React project section by section.
+
+Requirements:
+
+1. HERO SECTION
+- Make it more premium and unique.
+- Keep the company's software development identity.
+- Add a modern dashboard/developer illustration or abstract tech graphic on the right side.
+- Add floating technology badges (React, Node.js, MongoDB, AWS, AI).
+- Add animated statistics (100+ Projects, 5+ Years Experience, 95% Client Satisfaction).
+- Improve typography and spacing.
+- Make CTA buttons more attractive.
+- Add subtle animated background gradients and blurred shapes.
+- Add smooth Framer Motion animations.
+- Create a strong "wow" first impression.
+
+2. TRUST SECTION
+- Add a "Technologies We Work With" section using clean icons instead of fake company logos.
+- Include React, Node.js, MongoDB, Express, AWS, Next.js, Tailwind CSS.
+
+3. SERVICES
+- Replace generic service cards with premium glassmorphism cards.
+- Better hover animations.
+- Better icons.
+- More professional spacing.
+
+4. WHY CHOOSE US
+- Replace basic cards with a more premium layout.
+- Use animated feature cards.
+- Highlight reliability, scalability, performance and support.
+
+5. ABOUT
+- Improve typography.
+- Add a modern company image or illustration.
+- Add animated counters.
+
+6. PROJECTS
+- Create modern portfolio cards.
+- Add hover effects and project preview.
+
+7. TESTIMONIALS
+- Replace simple cards with premium review cards.
+
+8. CTA
+- Create a full-width premium call-to-action section with gradient background.
+
+9. FOOTER
+- Modern footer with better spacing and icons.
+
+10. GENERAL IMPROVEMENTS
+- Better typography
+- Better spacing
+- Better responsive layout
+- Better animations
+- Better color balance
+- Better visual hierarchy
+- Improve accessibility
+- Improve performance
+
+IMPORTANT:
+Do NOT convert this into a different website.
+Do NOT use a generic landing page template.
+The final result should look like "TCONGS Infotech Homepage Version 2"—a premium evolution of the existing company website.
+
+Keep the existing React + Tailwind project structure and only improve the UI/UX.

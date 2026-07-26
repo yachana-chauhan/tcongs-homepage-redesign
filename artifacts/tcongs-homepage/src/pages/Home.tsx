@@ -3,6 +3,7 @@ import Hero from '@/components/Hero';
 import TrustBar from '@/components/TrustBar';
 import Services from '@/components/Services';
 import WhyUs from '@/components/WhyUs';
+import Projects from '@/components/Projects';
 import Process from '@/components/Process';
 import Testimonials from '@/components/Testimonials';
 import CTA from '@/components/CTA';
@@ -17,6 +18,7 @@ export default function Home() {
         <TrustBar />
         <Services />
         <WhyUs />
+        <Projects />
         <Process />
         <Testimonials />
         <CTA />
